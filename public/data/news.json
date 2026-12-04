@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-04T04:29:10.783Z",
+  "updatedAt": "2026-12-04T14:58:39.561Z",
   "stories": [
+    {
+      "id": "ynet-gUd6-4eiD15WFQO4GuwM",
+      "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-04T12:35:26.000Z",
+      "url": "https://www.ynet.co.il/news/article/hkuagnxeqe",
+      "category": "תרחישי קואליציה",
+      "parties": [],
+      "people": [],
+      "excerpt": "רגע לפני פקיעת המנדט של איזנקוט, ובניסיון לסכל הקמת ממשלה ללא הליכוד, רה\"מ הביע לראשונה הסכמה לוועדת חקירה ממלכתית ל-7/10 - עם כוכבית. הוא גם הביע נכונות \"להקפיא את הרפורמה\". בישר טענו מנגד שהורים של חברי כנסת מוטרדים באופן אישי על ידיו: \"מפעיל לחץ היסטרי וחסר מעצורים\"",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-8v-VeHhVcR6MXassRW6l",
+      "title": "נפגש עם הרצוג: האפשרויות של איזנקוט - ולב המחלוקת מול יהדות התורה",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-04T11:04:49.000Z",
+      "url": "https://www.ynet.co.il/news/article/bkd7omxxqe",
+      "category": "מפלגות חרדיות",
+      "parties": [],
+      "people": [],
+      "excerpt": "יגיד \"עלה בידי\" או יבקש ארכה? המועמד להרכבת ממשלה נועד עם נשיא המדינה, יומיים לפני פקיעת המנדט. במפלגה החרדית אמרו כי לא תהיה תשובה על מתווה חוק הפטור עד מוצ\"ש, וכעת גם לא מתחייבים לכך. השאלה המרכזית: הרבנים יסכימו לפיקוח על נוכחות בישיבה?",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-5gbejyE-T_1C3okM-fuZ",
+      "title": "יותר מאיימת מצפון קוריאה: מחצית מצעירי ארה\"ב רואים בישראל \"מדינת אויב\"",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-04T07:00:03.000Z",
+      "url": "https://www.ynet.co.il/news/article/rjcqua1gql",
+      "category": "סקרים",
+      "parties": [],
+      "people": [],
+      "excerpt": "מבלי לשאול על נתניהו או על התנהלות צה\"ל בעזה: אחד מכל עשרה אמריקנים מתחת לגיל 30 רואה בישראל את האיום הגדול ביותר על ארצו, לעומת כ-80% מבני 65 ויותר שעדיין רואים בה בעלת ברית. לראשונה בסקר מכון רייגן: יותר מתנגדים מאשר תומכים לאספקת נשק לישראל. במקביל, פעילים אנטי-ישראלים הגיעו ל…",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-IorzDDj5u2Gmny_wKU-j",
       "title": "החליף אידיאולוגיה, החליף אנשים ובסוף נותר לבד",
@@ -4156,48 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "הנשיא העניק לאיזנקוט את המנדט, החרדים שומרים על עמימות, ובצל החשש שלו מפני המהלכים של ליברמן - רה\"מ שינה את הטון. הוא השתמש במילה \"אחדות\", אך לא מוכן לוותר בינתיים על מי משותפיו לקואליציה. תוך כדי, הוא לוחץ על דרעי להישאר לצדו. בישר! חוששים: אם יהיה עוד סבב, קמפיין גניבת הבחירות …",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "guardian-israel-CQkvJMnLPkeDvHp6dQNK",
-      "title": "Donald Trump’s power is on the wane. What next for Russia, Israel – and the rest of us? | Simon Tisdall",
-      "source": "The Guardian",
-      "author": "Simon Tisdall",
-      "publishedAt": "2026-11-08T06:00:32.000Z",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/08/donald-trump-power-russia-israel-us-president",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "With the global tide turning against him, the US president’s lame duck status could still aggravate old tensions and spark new explosions It was a victory for the world, too. People in the many countries that suffered pain, loss and cruel indignities at the hands of Donald Trump …",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-nBJ3UZCeff0ySHluPX6U",
-      "title": "ראש השב\"כ לשעבר מסביר: מדוע נפגש עם דוד זיני - ומה אמר לו?",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-08T05:57:48.000Z",
-      "url": "https://www.ynet.co.il/news/article/h19sutt6fe",
-      "category": "ביטחון",
-      "parties": [],
-      "people": [],
-      "excerpt": "עמי אילון סיפר בהפגנה בהבימה שראש השב\"כ הזמין אותו לפגישה ודן איתו על החשד להשפעה זרה בבחירות. \"לא העליתי בדעתי לסרב לו\", אמר. הוא כינה את זיני \"אמיץ\" - והסביר: \"הוא יודע את דעתי עליו\". לדבריו, העביר לו מסר: \"שירות ביטחון שפועל בדרך המערערת את אמון הציבור נכשל בתפקידו\"",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-0SiTN2IYaFVGtuldJnTf",
-      "title": "אז מה העם רוצה בעצם? / חנוך דאום",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-08T05:26:22.000Z",
-      "url": "https://www.ynet.co.il/news/article/yokra14944596",
-      "category": "מפלגות",
-      "parties": [],
-      "people": [],
-      "excerpt": "נכון, תוצאות הבחירות מבלבלות, אבל הן מותרות דרך פעולה סבירה אחת. הבעיה שצריך בשבילה אומץ",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
