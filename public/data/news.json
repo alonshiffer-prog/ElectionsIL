@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T18:07:14.466Z",
+  "updatedAt": "2026-12-06T00:12:06.125Z",
   "stories": [
+    {
+      "id": "ynet-NtMKeY--qJ8kp2d5Gyc2",
+      "title": "ותודה לציבור הערבי",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-05T22:04:00.000Z",
+      "url": "https://www.ynet.co.il/news/article/yokra14980581",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "תודה על ההשתתפות המרהיבה וההמונית בבחירות הדמוקרטיות. מתברר שאתם רואים בעצמכם חלק מהחברה הישראלית הרבה יותר משהיא רואה בכם חלק ממנה",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-yH_maUGVQo6Xbnp4XTfE",
+      "title": "האישה הראשונה בתפקיד: לירן אבישר בן חורין תהיה שרת האוצר",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-05T21:58:29.000Z",
+      "url": "https://www.ynet.co.il/news/article/rjcn00wmeql",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "פרסום ראשון: חברת הכנסת שעזבה את בנט וצפויה להתמזג לישר היא זו שתמונה לשרת האוצר בממשלת איזנקוט. קרן טרנר, שמוקמה גבוה יותר ברשימת ביחד, ויתרה על המשרד - וביקשה את משרד התחבורה",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-h3pNhzzhrq6xdRN8X0Qy",
       "title": "נתניהו במסע לחצים על החרדים, הרבנים בוחנים לדרוש שינויים במתווה עם איזנקוט",
@@ -31,7 +59,7 @@
     },
     {
       "id": "ynet-2ce7peH1rNAdQWjkxq4p",
-      "title": "בדרך לתפנית ביחסים? הממשלה החדשה בשבדיה - ושרת החוץ שהתנדבה בצה\"ל",
+      "title": "בדרך לתפנית ביחסים? הממשלה החדשה בשבדיה - ושרת החוץ הפרו ישראלית",
       "source": "ynet",
       "author": "",
       "publishedAt": "2026-12-05T09:12:15.000Z",
@@ -4170,34 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "Former military chief says prime minister brought Israel to historic crisis and it is approaching ‘point of no return’ Israel’s former military chief Gadi Eisenkot started the tough task of forming a government on Sunday, reaching out to Benjamin Netanyahu’s allies as he said the…",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-SoS_7OdqtlfvJ_KdciUX",
-      "title": "בגוש איזנקוט מפנים חיצים לליברמן, שעונה: \"אתם נותנים פרס לנתניהו\"",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-08T17:49:01.000Z",
-      "url": "https://www.ynet.co.il/news/article/sj0upqr6ge",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "המנדט אצל איזנקוט, המפתח אצל יו\"ר ישראל ביתנו: בכירים בגוש שמוביל יו\"ר ישר! חושדים שליברמן מתכנן את \"היום שאחרי\" - אם ייכשלו הניסיונות להרכבת ממשלה, והמנדט יעבור לכנסת. \"מדובר על ממשלה להחלפת נתניהו - שתפעל בהמשך לגדול עם רוב ברור\", אמר גורם בגוש. ליברמן: \"ממשלת מיעוט תחזיק פחות …",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "guardian-israel-7_pUl8TvkKF2RhEBbmzP",
-      "title": "Israelis and Palestinians react as Eisenkot given mandate to form government – video",
-      "source": "The Guardian",
-      "author": "",
-      "publishedAt": "2026-11-08T16:24:39.000Z",
-      "url": "https://www.theguardian.com/world/video/2026/nov/08/israelis-and-palestinians-react-as-eisenkot-given-mandate-to-form-government-video",
-      "category": "מפלגות",
-      "parties": [],
-      "people": [],
-      "excerpt": "Israelis gathered in the streets of Tel Aviv as Israel’s president gave Gadi Eisenkot - prime minister Benjamin Netanyahu’s ⁠strongest rival - the mandate try to ​form a new government, after a deadlocked election that left neither politician ⁠with a clear path to power. Eisenkot…",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
