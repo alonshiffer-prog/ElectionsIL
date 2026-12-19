@@ -1,9 +1,23 @@
 {
-  "updatedAt": "2026-12-19T19:09:04.910Z",
+  "updatedAt": "2026-12-19T23:54:58.078Z",
   "stories": [
     {
+      "id": "ynet-nK6oOQO8NnowIgvjAvMT",
+      "title": "סון הר מלך סירבה לקרוא למפגינים לא לתקוף נהגים ערבים - ונטשה ריאיון",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-19T20:26:46.000Z",
+      "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "\"תקשיב, הניסיון הדמגוגי שלכם להפוך את זה עלינו לא יעבוד\", אמרה חברת הכנסת לכתב ששאל אם בכוונתה לקרוא למוחים נגד ממשלת איזנקוט שלא לתקוף נהגים ערבים. שלשום שברה את ידה אחרי שהוטחה לרצפה בידי שוטר",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
       "id": "ynet-D8N84FbgM2wWLEdioatr",
-      "title": "המון מקיף את רכבו של יו\"ר הכנסת שנצור בתוכו; כשנכנס לבית כנסת - המתפללים עזבו",
+      "title": "המון הקיף את רכבו של יו\"ר הכנסת במשך שעתיים; כשנכנס לבית כנסת - המתפללים עזבו",
       "source": "ynet",
       "author": "",
       "publishedAt": "2026-12-19T18:49:59.000Z",
@@ -11,7 +25,7 @@
       "category": "דת ומדינה",
       "parties": [],
       "people": [],
-      "excerpt": "יו\"ר הכנסת התארח בבית משפחתו ביישוב בני דקלים, ונתקל בחרם בבית הכנסת: \"לא רוצים להתפלל עם מתן כהנא\". עם צאת השבת הגיעו תושבים רבים אל הבית, ואנשי יס\"מ הגיעו לחלץ ממנו את כהנא - ורכבו נתקע במהומה. הוא מסר: \"מצער שגם בעת הזו אנו עדים לתופעות של חרם והדרה\". איזנקוט: \"אירוע חמור שאסו…",
+      "excerpt": "יו\"ר הכנסת התארח ביישוב בני דקלים שהוקם ע\"י מפוני ההתנתקות, ונתקל במחאות חריגות: תחילה, מתפללים נטשו את בית הכנסת כשנכנס (\"לא רוצים להתפלל עם מתן כהנא\"), ועם צאת שבת הגיעו מפגינים רבים אל הבית. שוטרי יס\"מ הגיעו לחלצו, ואז רכבו נתקע בין ההמון. הוא מסר: \"מצער שגם בעת הזו אנו עדים ל…",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     },
@@ -4184,20 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "פרסום ראשון: יו\"ר ועדת הבחירות המרכזית זימן אליו את חוקרי שב\"כ והמשטרה שחקרו את פרשת החשד להטיית בחירות - כדי להתרשם באופן בלתי אמצעי מהממצאים. אלה אמרו לו כי אין חשש כי הבחירות \"נגנבו\". ראש השירות אישר את קיום הפגישה",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "guardian-israel-DEj7rRfCAO7EGyEPxbkd",
-      "title": "Race to lead Senate Democrats the latest battlefield in party’s tussle over Israel",
-      "source": "The Guardian",
-      "author": "Alice Speri",
-      "publishedAt": "2026-11-21T12:00:57.000Z",
-      "url": "https://www.theguardian.com/us-news/2026/nov/21/senate-democrats-chuck-schumer-chris-van-hollen",
-      "category": "מפלגות",
-      "parties": [],
-      "people": [],
-      "excerpt": "Chris Van Hollen and Chuck Schumer represent conflicting visions on issue that has become ‘litmus test’ for Democratic voters The race to lead the Democratic Party’s incoming Senate majority has become the latest battlefield between two conflicting visions for how the US should r…",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
