@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-22T02:42:58.425Z",
+  "updatedAt": "2026-12-22T10:25:02.521Z",
   "stories": [
+    {
+      "id": "ynet-44xhir66b3-uHuoFIzXw",
+      "title": "אמא שלי מפחדת לבוא לבקר אותי בחיפה",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-22T05:14:31.000Z",
+      "url": "https://www.ynet.co.il/news/article/bygoitvzxx",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "יש הבדל מהותי בין ביקורת על עמדותיהן של מפלגות ערביות לבין הטלת ספק בלגיטימיות של האזרחים הערבים כשותפים פוליטיים. הראשונה היא חלק בלתי נפרד מהדמוקרטיה. השנייה מערערת על אחד מעקרונות היסוד שלה",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-5Ev92fMHlqS4o33mMZlA",
+      "title": "המסיכות יורדות",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-22T04:55:41.000Z",
+      "url": "https://www.ynet.co.il/news/article/yokra14997735",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "לא זו בלבד שהציבור נפל קרבן לשקרים באשר להבטחות הבחירות של המפלגות, הוא רומה גם באשר לטיעונים הנוגעים לכללי המשחק הדמוקרטי",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-cd607jLNyi-5Ks6z87bw",
+      "title": "תמונת ראי",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-22T04:53:34.000Z",
+      "url": "https://www.ynet.co.il/news/article/yokra14997728",
+      "category": "דת ומדינה",
+      "parties": [],
+      "people": [],
+      "excerpt": "נסו להיזכר מה הרגשתם בינואר 2023, כשקראתם את ההסכמים הקואליציוניים עם בן גביר וסמוטריץ'. לא חשבתם שהממשלה בלתי חוקית. חששתם שמשהו בזהות המדינה עומד להשתנות בלי שאיש שאל אתכם. זו בדיוק התחושה של מיליוני ישראלים היום.",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-GqskKKc7ZV9FyJ4ThQ3h",
       "title": "למרות שנערך למינוי, לפיד החליט: מיקי לוי לא יהיה השגריר בבריטניה",
@@ -4156,48 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "כמעט אין תופעה שמכתימה ציבור שלם כמו האלימות המשתוללת ביהודה ושומרון. אין סוגיה שבה הנזק בארה\"ב ובעולם כה גדול והתועלת לישראל כה קטנה. שילובה במו\"מ הקואליציוני נחוץ לא רק מטעמי חוק וסדר - הוא אוויר מדיני לנשימה",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-MvayQ0yc0uqJQdyvBDLY",
-      "title": "מקפלים דגלים",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-23T22:02:00.000Z",
-      "url": "https://www.ynet.co.il/news/article/yokra14967543",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "הציבור כואב במיוחד כשהוא נוכח לדעת שגם לאחר מערכת בחירות קריטית, השיח נותר שבוי בשבטיות. ממשלה רחבה במציאות הנתונה אמורה לעמעם את הקיטוב, ועל כולם להירתם למאמץ",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "guardian-israel-fkzY4YGZdZ40TMQMYvqG",
-      "title": "Israel seeks to jail Palestinian student activist without trial after dorm arrest",
-      "source": "The Guardian",
-      "author": "Emma Graham-Harrison in Jerusalem",
-      "publishedAt": "2026-11-23T19:48:58.000Z",
-      "url": "https://www.theguardian.com/world/2026/nov/23/student-arrest-racist-campaign-israel-palestine-benjamin-netanyahu",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "Mahdi Tounsi appeared with visible bruising after being interrogated by police on his association with Israeli-Palestinian organisations Israeli professors, students and rights activists are calling for the immediate release of Mahdi Tounsi, a sociology student at Jerusalem’s Heb…",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-ja_MAwIyKUU8AufqTx1I",
-      "title": "\"לעצור את דדי ברנע\": תלונה בגרמניה נגד ראש המוסד לשעבר בגלל מבצע הביפרים",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-23T15:33:43.000Z",
-      "url": "https://www.ynet.co.il/news/article/hjtq80bkqg",
-      "category": "ביטחון",
-      "parties": [],
-      "people": [],
-      "excerpt": "לקראת נאומו הצפוי של ברנע בבונדסטאג, ארגון זכויות אדם דרש להוציא נגדו צו מעצר בחשד לפשעי מלחמה. הביקור המתוכנן בבונדסטאג גם עורר מחאה בקרב חברי מפלגת הירוקים. בכיר במודיעין הגרמני תקף: \"כפיות טובה חסרת בושה\"",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
