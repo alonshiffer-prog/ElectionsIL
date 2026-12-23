@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T19:25:50.849Z",
+  "updatedAt": "2026-12-23T01:27:32.049Z",
   "stories": [
+    {
+      "id": "guardian-israel-V4JoqNFKqaN94HV8MmPJ",
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "source": "The Guardian",
+      "author": "Andrew Roth in Washington",
+      "publishedAt": "2026-12-23T00:57:38.000Z",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyah…",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-pQCCCUyiQxiyDjqDfI57",
       "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
@@ -4184,20 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "יו\"ר הציונות הדתית תקף את יהדות התורה על מגעיה להצטרף לממשלה בתמיכה אפשרית של מפלגות ערביות: \"פשע שלא יסולח\". אשר וגולדקנופף ענו לו, ופרוש השווה את ישראל לברה\"מ: \"חושבים שאפשר לשנות אנשים באמצעות כלא\". פינדרוס: \"דורשים שלא יהיו מכסות. אחריות של איזנקוט שהחוק יעבור בג\"ץ\"",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-UbGGy5CSsjQOk6MfA-GZ",
-      "title": "נסללה הדרך למינוי אלרון: גוש נתניהו לא יציג מועמדים נוספים למבקר המדינה",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-24T09:00:21.000Z",
-      "url": "https://www.ynet.co.il/news/article/synd4nfkml",
-      "category": "מפלגות",
-      "parties": [],
-      "people": [],
-      "excerpt": "נציגי הליכוד וש\"ס אמרו בדיון בוועדה המסדרת כי לא יציגו מועמד מול יוסף אלרון בבחירות למבקר המדינה, והסיעות הכריעו כי הוא יישאר המועמד היחיד. המשמעות: שופט העליון בדימוס צפוי להתמנות בשבוע הבא לתפקיד החשוב - שלא מאויש כבר 4 חודשים",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
