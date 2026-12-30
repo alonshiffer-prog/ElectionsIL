@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-29T23:45:17.712Z",
+  "updatedAt": "2026-12-30T06:44:03.716Z",
   "stories": [
+    {
+      "id": "ynet-SQl6gouLqFYn9BpV2xZg",
+      "title": "המוסד מגייס: לארגון הביון דרוש סוכן נסיעות",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-30T06:18:09.000Z",
+      "url": "https://www.ynet.co.il/news/article/bkgoczmfme",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "מהגדרות התפקיד במודעת דרושים יוצאת דופן שפרסם ארגון הביון הישראלי ל\"מתאם נסיעות ושיגור\" - עולה כי מדובר בסוכן נסיעות לכל דבר. המועמד הנבחר יזמין כרטיסים גם לטיסות פרטיות. בין תנאי הסף: 3 שנות ניסיון",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-LiuTnqJ8Uu09j14mWXOP",
+      "title": "\"למנוע ממנו להגיע לכנסת, הוא מטמא אותה\": המינוי של סגן השר והסערה בישר",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-30T06:15:03.000Z",
+      "url": "https://www.ynet.co.il/news/article/hk4mewzm7g",
+      "category": "ביטחון",
+      "parties": [],
+      "people": [],
+      "excerpt": "סגן השר לביטחון פנים נמרוד שפר מינה את ינאל ג'בארין לצוות הדוברות שלו. אחרי המינוי צצו התבטאויות שלו, ובהן \"פלסטין השלמה מהנהר ועד הים\". ח\"כ אליסף פרץ בקבוצה פנימית של המפלגה: \"אני מבקש לדעת אם זה אמיתי\". ב-ynet פורסם בשבוע שעבר כי ח\"כים בישר סבורים שפרץ \"בא להטריל את רה\"מ\"",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-Nh5HOo_bNTPKOxQC7jUH",
       "title": "חזיז ורע\"מ",
@@ -4170,34 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netany…",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-Qa6ApWER638NPGw0s39_",
-      "title": "פיצוץ במגעים לאחדות, איזנקוט לנתניהו: \"מחויב לגוש השינוי\"",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-29T12:11:10.000Z",
-      "url": "https://www.ynet.co.il/news/article/h1af89t17g",
-      "category": "מפלגות חרדיות",
-      "parties": [],
-      "people": [],
-      "excerpt": "יו\"ר ישר צועד לעבר ממשלה בתמיכת רע\"מ ויהדות התורה בניסיון להכריז כבר השבוע \"עלה בידי\", ונפגש כעת עם בנט. לנתניהו אמר כי הליכוד מוזמן להצטרף \"בהתאם לקווי היסוד\", ובכך תם המו\"מ. סביבת רה\"מ: \"איזנקוט מתבצר\". התקדמות להסכם קואליציוני בין איזנקוט לבנט, שלא עודכן בפיצוץ במגעים לאחדות; …",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-f4IIzgBNJHG6gvk_qCvP",
-      "title": "בחירות גורליות בספרד: רה\"מ האנטי-ישראלי \"לא מדמיין הפסד\", גם מנהיג הימין טוען ל\"טבח בעזה\"",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-29T10:01:15.000Z",
-      "url": "https://www.ynet.co.il/news/article/s1oibsyyqg",
-      "category": "סקרים",
-      "parties": [],
-      "people": [],
-      "excerpt": "מיליונים מצביעים בבחירות שהפכו למשאל עם על שלטונו בן 8 השנים של פדרו סנצ'ס, \"כוכב השמאל העולמי\" בשל מתקפותיו על ישראל, התנגדותו לטראמפ ומדיניות הגירה פתוחה. הסקרים חוזים ניצחון ל\"טכנוקרט\" ומנהיג הימין אלברטו נונייס פייחו, שמבטיח לשים סוף ל\"שנים של שחיתות\", ותוקף את סנצ'ס על ניהול…",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
