@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-30T21:02:09.238Z",
+  "updatedAt": "2026-12-30T23:43:05.837Z",
   "stories": [
+    {
+      "id": "ynet-B227_-Z_EkbT_6oHu54F",
+      "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-30T22:49:27.000Z",
+      "url": "https://www.ynet.co.il/news/article/byjllymzql",
+      "category": "מפלגות",
+      "parties": [],
+      "people": [],
+      "excerpt": "רון לאודר הודיע על הפרישה שנתיים לפני תום כהונתו, בארגון מינו לו מחליפים בהתאם להמלצתו - ונתקלו בהתנגדות חריפה. הפילנתרופ ויזם הנדל\"ן הישראלי-קנדי סילבן אדמס קרא לקיים בחירות, והכריז שיתמודד: \"כוח הקונגרס נובע מהקהילות שהוא מייצג. חייבת להיות להן הזכות לבחור את ההנהגה שלהן\"",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-SD4HzlKMtXr8Qej3zXO2",
+      "title": "אני התאמצתי להבין את הכאב שלכם, עכשיו תורכם",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-30T22:03:00.000Z",
+      "url": "https://www.ynet.co.il/news/article/yokra15007262",
+      "category": "תרחישי קואליציה",
+      "parties": [],
+      "people": [],
+      "excerpt": "אני פונה לראש הממשלה איזנקוט, לשרים, לחברי הכנסת. תקשיבו לנו. ואז, תשאלו את עצמכם מה עושים כדי שתקום ממשלה ציונית",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
+    {
+      "id": "ynet-gM5DUdZ_zp9-TmTGTupH",
+      "title": "\"מעל לכל מחלוקת\": החיבור המפתיע בכנסת למען שיקום הצפון",
+      "source": "ynet",
+      "author": "",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "url": "https://www.ynet.co.il/news/article/yokra15007213",
+      "category": "ביטחון",
+      "parties": [],
+      "people": [],
+      "excerpt": "דבר אחד מחבר בין ח\"כ ניסן זאבי מביחד וח\"כ יצחק קרויזר מעוצמה יהודית: הם היחידים במשכן הכנסת שמתגוררים בצפון הרחוק, סמוך לגבולות עם לבנון וסוריה. לאחר שלוש שנות מלחמה, הצפון עדיין לא חזר למסלול ושני הח\"כים החליטו להקים שדולה משותפת ויפקחו על יישום החלטות הממשלה באמצעות סוכני AI",
+      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
+      "cluster": null
+    },
     {
       "id": "ynet-yK2u2fOWNozXzVb07Ejz",
       "title": "נתניהו לאיזנקוט: \"לא לוותר על הפלת המשטר באיראן, התוכנית מוכנה\"",
@@ -4156,48 +4198,6 @@
       "parties": [],
       "people": [],
       "excerpt": "האנשים שהפרו כל הבטחת בחירות למצביעים שלהם, שמוכנים לתת לחרדים כל מה שעד רגע התעקשו עליו - הם מזהירים מתרגיל",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-GJ9z-gnL8dC6Amq0bxz_",
-      "title": "עכשיו הזמן ל\"חוק יסוד: החקיקה\"",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-29T22:03:00.000Z",
-      "url": "https://www.ynet.co.il/news/article/yokra14973811",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "ברור כיום יותר מתמיד כי ללא סמכות לביקורת שיפוטית על חקיקת הכנסת, אין אף גורם אחר שיעצור את הקואליציה מלעשות באמצעות רוב מזערי ככל העולה על רוחה. מכאן ועד לקריסת המשטר הדמוקרטי הדרך קצרה",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "ynet-qbgmqcSEYv_Xr53PQOap",
-      "title": "מה רוצה בנט, מה רוצים החרדים - והיעד של איזנקוט: השבעת ממשלה תוך שבוע",
-      "source": "ynet",
-      "author": "",
-      "publishedAt": "2026-11-29T21:46:22.000Z",
-      "url": "https://www.ynet.co.il/news/article/s1ayemqyme",
-      "category": "מפלגות חרדיות",
-      "parties": [],
-      "people": [],
-      "excerpt": "אחרי הפיצוץ בפגישה עם נתניהו והחשיפה ב-ynet של הצעות הרוטציה, איזנקוט פועל בנתיב אחד - ומאיץ את המו\"מ עם כולם במקביל. יו\"ר יהדות התורה צינן את ההתלהבות בגוש השינוי, ביטאון המפלגה: \"על פי הנחיית מרן ורבנן, המגעים נמשכים\". יו\"ר ביחד רוצה לראות את מתווה הגיוס, וגם הוא לא סגר עדיין ד…",
-      "excerptLabel": "קטע מתיאור ה־RSS של המקור",
-      "cluster": null
-    },
-    {
-      "id": "bbc-au6dYEVreQXR09lFOXnV",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "source": "BBC News",
-      "author": "",
-      "publishedAt": "2026-11-29T21:25:49.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "category": "תרחישי קואליציה",
-      "parties": [],
-      "people": [],
-      "excerpt": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
       "excerptLabel": "קטע מתיאור ה־RSS של המקור",
       "cluster": null
     }
